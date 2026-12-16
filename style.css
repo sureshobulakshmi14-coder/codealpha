@@ -1,0 +1,86 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.flashcard {
+    background: #f3f0ff;
+    padding: 35px 20px;
+    border-radius: 15px;
+    min-height: 150px;
+    margin-bottom: 25px;
+}
+
+.flashcard h2 {
+    color: #5b3cc4;
+    margin-bottom: 15px;
+}
+
+.flashcard p {
+    color: #444;
+    line-height: 1.5;
+}
+
+button {
+    background: #6741d9;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 6px 3px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #4c2ca8;
+}
+
+.add-card {
+    margin-top: 25px;
+}
+
+.add-card h3 {
+    margin-bottom: 15px;
+    color: #5b3cc4;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
